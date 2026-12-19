@@ -3,8 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prathmesh Haridas | iOS Portfolio</title>
-    <meta name="description" content="iOS-styled portfolio of Prathmesh Haridas: software engineer, iOS + Flutter developer, and Hindustani classical musician.">
+    <title>Prathmesh Haridas | Full-stack Product Engineer</title>
+    <meta name="description" content="Full-stack product engineer. Built scheduling and Stripe payments for a live healthcare SaaS on web, mobile and desktop.">
+    <meta property="og:title" content="Prathmesh Haridas | Full-stack Product Engineer">
+    <meta property="og:description" content="Built scheduling and Stripe payments for a live healthcare SaaS on web, mobile and desktop.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pjharidas.github.io/">
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="shortcut icon" href="assets/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -460,12 +464,12 @@
         <section class="hero">
             <div class="container hero-grid">
                 <div class="hero-content">
-                    <span class="status">Open to iOS internships</span>
-                    <h1>Building elegant digital products that <span>feel native.</span></h1>
-                    <p class="hero-role">Software Engineer · iOS + Flutter · Hindustani Classical Musician</p>
+                    <span class="status">Full-stack product engineer</span>
+                    <h1>Building products end to end, from idea to <span>production.</span></h1>
+                    <p class="hero-role">Flutter · Node.js · Firebase · Stripe · AI features</p>
                     <p class="hero-subtitle">
-                        I'm Prathmesh Haridas, a Full-Stack Flutter Developer and AI Engineer focused on scalable cross-platform apps,
-                        clean backend architecture, and thoughtful user experiences.
+                        I'm Prathmesh Haridas, a software engineer at ChiroSimple. I built its scheduling product and Stripe payments, from the database
+                        to the screens clinics use every day, on web, mobile and desktop.
                     </p>
                     <div class="cta-row">
                         <a class="btn btn-primary" href="#projects">Explore Projects</a>
@@ -495,7 +499,7 @@
                         </div>
                         <div class="meta-row">
                             <span>Focus</span>
-                            <strong>Healthcare systems + Audio UX</strong>
+                            <strong>SaaS, payments, scheduling, AI</strong>
                         </div>
                     </div>
                     <div class="hero-links">
@@ -510,16 +514,16 @@
         <section>
             <div class="container stats-grid">
                 <article class="stat">
-                    <strong>4+ Years</strong>
-                    <span>Flutter Engineering</span>
+                    <strong>Scheduling</strong>
+                    <span>Built from scratch, front end and back end</span>
                 </article>
                 <article class="stat">
-                    <strong>265+</strong>
-                    <span>Production Commits</span>
+                    <strong>Payments</strong>
+                    <span>Stripe invoicing, refunds, card on file</span>
                 </article>
                 <article class="stat">
                     <strong>5 Platforms</strong>
-                    <span>Parity Deployment</span>
+                    <span>Web, Android, iOS, Windows, macOS</span>
                 </article>
                 <article class="stat">
                     <strong>IEEE</strong>
@@ -532,9 +536,8 @@
             <div class="container section-card">
                 <h2>Professional Summary</h2>
                 <p class="section-intro">
-                    Software Engineer and a Hindustani Classical musician. I enjoy building products that are both technically robust and thoughtfully designed.
-                    Professionally, I develop healthcare software used across iOS, Web, Android, and Desktop platforms, while my musical training under
-                    Padma Shri Ustad Shahid Parvez Khan continues to inspire my interest in audio technology, user experience, and creative software.
+                    I like owning a feature from the first conversation to production. At ChiroSimple I build healthcare software used on web, mobile
+                    and desktop. I am also a trained sitar player, which is where my interest in audio products comes from.
                 </p>
             </div>
         </section>
@@ -550,11 +553,11 @@
                         </div>
                         <ul>
                             <li>Develop and maintain production healthcare software serving clinics across Web, Android, iOS, and Desktop platforms.</li>
-                            <li>Built scheduling systems, appointment workflows, clinician availability management, and automated PDF report generation.</li>
+                            <li>Built and shipped the scheduling product from scratch: booking, appointment workflows and clinician availability.</li>
+                            <li>Automated PDF report generation for clinics.</li>
                             <li>Engineered Stripe payment infrastructure supporting invoicing, refunds, card-on-file payments, and automated fee collection.</li>
-                            <li>Developed backend services using Firebase, Firestore, Twilio, and GCP Cloud Functions.</li>
-                            <li>Contributed 265+ production commits while modernizing critical modules within a large legacy codebase.</li>
-                            <li>Led architecture and delivery for a healthcare EHR platform across Android, iOS, Web, Windows, and macOS.</li>
+                            <li>Developed backend services using Node.js, Firebase, Firestore, Twilio, and GCP Cloud Functions.</li>
+                            <li>Modernized critical modules in a large legacy codebase and fixed data-consistency problems.</li>
                         </ul>
                     </article>
                     <article class="timeline-item">
@@ -565,7 +568,6 @@
                         <ul>
                             <li>Improved mobile application performance by resolving frontend bottlenecks and optimizing rendering workflows.</li>
                             <li>Integrated REST APIs and enhanced real-time data synchronization across production mobile applications.</li>
-                            <li>Resolved performance bottlenecks and improved data flow via robust API integrations.</li>
                         </ul>
                     </article>
                 </div>
@@ -576,9 +578,21 @@
             <div class="container">
                 <h2>Projects</h2>
                 <p class="section-intro">
-                    iOS-first experiences, audio tooling, and cross-platform healthcare products that balance craft with reliability.
+                    AI, healthcare and audio products.
                 </p>
                 <div class="cards">
+                    <article class="project-card">
+                        <h3>SessionNotes AI</h3>
+                        <div class="project-meta">
+                            <span class="tag">Flutter Web</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">Gemini</span>
+                        </div>
+                        <ul>
+                            <li>Records or uploads audio in the browser, then produces a transcript, a summary and action items.</li>
+                            <li>Includes Google sign-in, search, PDF export and Google Calendar export.</li>
+                        </ul>
+                    </article>
                     <article class="project-card">
                         <h3>RaagGuru</h3>
                         <div class="project-meta">
@@ -588,19 +602,6 @@
                         <ul>
                             <li>Built a digital riyaz companion for Hindustani Classical musicians by combining tanpura generation, metronome functionality, and real-time pitch analysis into a single application.</li>
                             <li>Designed pitch-detection workflows to help students identify sur inconsistencies and track progress across practice sessions.</li>
-                        </ul>
-                    </article>
-                    <article class="project-card">
-                        <h3>SessionNotes AI</h3>
-                        <div class="project-meta">
-                            <span class="tag">SwiftUI</span>
-                            <span class="tag">AVFoundation</span>
-                            <span class="tag">OpenAI</span>
-                        </div>
-                        <ul>
-                            <li>Built an audio-to-summary workflow that turns long conversations into clear notes and actionable insights.</li>
-                            <li>Built a meeting intelligence tool that transforms long audio recordings into concise summaries, action items, and follow-up tasks.</li>
-                            <li>Implemented audio capture, transcription pipelines, and AI-powered information extraction to reduce manual note-taking.</li>
                         </ul>
                     </article>
                     <article class="project-card">
@@ -615,24 +616,13 @@
                         </ul>
                     </article>
                     <article class="project-card">
-                        <h3>Healthcare EHR Platform</h3>
-                        <div class="project-meta">
-                            <span class="tag">Flutter</span>
-                            <span class="tag">Firebase</span>
-                            <span class="tag">GCP</span>
-                        </div>
-                        <ul>
-                            <li>Delivered a cross-platform EHR ecosystem with multi-location sync, scheduling, and production-grade reliability.</li>
-                        </ul>
-                    </article>
-                    <article class="project-card">
                         <h3>ArogyaGram</h3>
                         <div class="project-meta">
                             <span class="tag">Flutter</span>
                             <span class="tag">Healthcare</span>
                         </div>
                         <ul>
-                            <li>Created a healthcare support app featuring symptom-based disease discovery and medication reminders.</li>
+                            <li>Hackathon healthcare app with symptom-based disease discovery and medication reminders.</li>
                         </ul>
                     </article>
                     <article class="project-card">
@@ -685,47 +675,46 @@
                 <h2>Technical Skills</h2>
                 <div class="skills-grid">
                     <div class="skill-group">
-                        <h3>Languages</h3>
+                        <h3>Front end and mobile</h3>
                         <div class="skill-chips">
-                            <span class="chip">Swift</span>
+                            <span class="chip">Flutter</span>
                             <span class="chip">Dart</span>
-                            <span class="chip">Python</span>
-                            <span class="chip">JavaScript</span>
-                            <span class="chip">C++</span>
-                            <span class="chip">SQL</span>
+                            <span class="chip">Riverpod</span>
+                            <span class="chip">Responsive web</span>
+                            <span class="chip">Desktop</span>
                         </div>
                     </div>
                     <div class="skill-group">
-                        <h3>iOS</h3>
+                        <h3>Backend and cloud</h3>
                         <div class="skill-chips">
-                            <span class="chip">SwiftUI</span>
-                            <span class="chip">UIKit</span>
-                            <span class="chip">Xcode</span>
-                            <span class="chip">AVFoundation</span>
-                            <span class="chip">CoreData</span>
-                            <span class="chip">SwiftData</span>
-                        </div>
-                    </div>
-                    <div class="skill-group">
-                        <h3>Architecture</h3>
-                        <div class="skill-chips">
-                            <span class="chip">MVVM</span>
-                            <span class="chip">Async/Await</span>
+                            <span class="chip">Node.js</span>
+                            <span class="chip">Express</span>
+                            <span class="chip">Firebase</span>
+                            <span class="chip">Firestore</span>
+                            <span class="chip">Cloud Functions</span>
+                            <span class="chip">Google Cloud</span>
                             <span class="chip">REST APIs</span>
                             <span class="chip">WebSockets</span>
                         </div>
                     </div>
                     <div class="skill-group">
-                        <h3>Cloud & Tools</h3>
+                        <h3>Integrations</h3>
                         <div class="skill-chips">
-                            <span class="chip">Firebase</span>
-                            <span class="chip">Firestore</span>
-                            <span class="chip">GCP Cloud Functions</span>
-                            <span class="chip">Git</span>
-                            <span class="chip">GitHub</span>
                             <span class="chip">Stripe</span>
                             <span class="chip">Twilio</span>
-                            <span class="chip">Agile/Scrum</span>
+                            <span class="chip">Gemini API</span>
+                            <span class="chip">Google Calendar</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h3>Languages</h3>
+                        <div class="skill-chips">
+                            <span class="chip">Dart</span>
+                            <span class="chip">JavaScript</span>
+                            <span class="chip">TypeScript</span>
+                            <span class="chip">Python</span>
+                            <span class="chip">SQL</span>
+                            <span class="chip">Swift</span>
                         </div>
                     </div>
                 </div>
